@@ -1,6 +1,6 @@
 # Agentic AI Learning Journey
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-Local_LLM-black) ![Progress](https://img.shields.io/badge/Day_01-Completed-brightgreen)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-Local_LLM-black) ![Progress](https://img.shields.io/badge/Day_02-In_progress-blue)
 
 A hands-on engineering portfolio by **Mohammed Zaiyan K**, exploring local language models, AI automation and agentic systems through incremental projects.
 
@@ -9,6 +9,7 @@ A hands-on engineering portfolio by **Mohammed Zaiyan K**, exploring local langu
 | Day | Focus | Outcome |
 |---|---|---|
 | [01](day-01/README.md) | Local LLM integration | Conversational CLI assistant with session memory and streaming |
+| [02](day-02/README.md) | Structured AI support | Domain-specific camera support, JSON classification and exception recovery (in progress) |
 
 ## Featured project — Local AI Assistant
 
@@ -26,6 +27,12 @@ flowchart LR
 
 [Explore Day 01](day-01/README.md) · [Final implementation](day-01/task-4.py)
 
+## Latest project — AI-Powered Camera Support
+
+A domain-specific support prototype that converts customer complaints into structured issue, priority and technician-requirement fields. Includes recovery from selected errors and failed-request history rollback.
+
+[Explore Day 02](day-02/README.md) · [Latest implementation](day-02/task-7.py)
+
 ## Quick start
 
 Install Python and Ollama, then run:
@@ -41,7 +48,9 @@ On Windows, use `py` if needed. Type `exit` to quit.
 ## Roadmap
 
 - [x] Local LLM integration, conversation memory and streaming
-- [ ] System prompts and structured outputs
+- [x] System prompts and structured outputs
+- [x] Basic exception handling and recovery
+- [ ] Rule-based support automation (in progress)
 - [ ] Tool calling and external integrations
 - [ ] Retrieval and persistent memory
 - [ ] Agent workflows and practical business automation
