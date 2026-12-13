@@ -4,3 +4,5 @@ __pycache__/
 venv/
 .env
 .env.*
+# Local customer support records
+support_tickets.csv
